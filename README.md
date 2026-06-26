@@ -1,36 +1,183 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Nebula — 
 
-## Getting Started
+A premium AI SaaS landing page built for **FrontEnd Battle 3.0 (IIT Bhubaneswar)**. 
+Nebula is a futuristic AI infrastructure platform designed to orchestrate distributed cognition at scale. Acting as a bare-metal GPU coordinator, Nebula routes embeddings, optimizes inference models, and scales distributed virtual swarms with ultra-low latency.
 
-First, run the development server:
+
+## 🌐 Live Demo
+
+**Deployment:** https://feb-five-jade.vercel.app/
+
+## ✨ Features
+
+### 🎨 Premium UI & Design
+
+* Dark futuristic AI aesthetic
+* Glassmorphism effects
+* JetBrains Mono typography
+* Animated grid backgrounds
+* Ambient lighting and glow effects
+* Responsive layouts
+
+### 🚀 Interactive Experience
+
+* Sticky navigation with blur effects
+* Animated hero section
+* Cursor-reactive dashboard
+* Scroll reveal animations
+* Hover interactions
+* Floating UI elements
+* Animated statistics counters
+
+### 📦 Feature System
+
+* Desktop Bento Grid layout
+* Mobile Accordion layout
+* Shared active state between layouts
+* Smooth transitions and interactions
+
+### 💰 Dynamic Pricing Engine
+
+* Monthly / Annual billing toggle
+* INR / USD / EUR currency support
+* Automatic 20% annual discount
+* Dynamic pricing calculations
+* Optimized state management
+
+### 📱 Responsive Design
+
+* Mobile-first approach
+* Tablet optimized
+* Desktop optimized
+* No horizontal overflow
+* Smooth breakpoint transitions
+
+### ⚡ Performance & SEO
+
+* Semantic HTML
+* Open Graph metadata
+* Optimized animations
+* Accessibility considerations
+* SEO-friendly structure
+* Performance-focused implementation
+
+---
+
+## 🛠️ Tech Stack
+
+* **Next.js**
+* **React**
+* **TypeScript**
+* **Tailwind CSS**
+* **CSS Animations**
+* **Web Animations API**
+* **Intersection Observer API**
+
+---
+
+## 🎯 Competition Requirements Implemented
+
+✅ Fully responsive website
+
+✅ SEO optimized structure
+
+✅ Bento Grid → Accordion transformation
+
+✅ Persistent active state
+
+✅ Dynamic pricing engine
+
+✅ Currency switching
+
+✅ Annual discount calculations
+
+✅ Performance optimization
+
+✅ Accessibility considerations
+
+---
+
+## 🎨 Design System
+
+### Colors
+
+| Color                | Hex       |
+| -------------------- | --------- |
+| Oceanic Noir         | `#172B36` |
+| Nocturnal Expedition | `#114C5A` |
+| Forsythia            | `#FFC801` |
+| Deep Saffron         | `#FF9932` |
+| Mystic Mint          | `#D9E8E2` |
+| Arctic Powder        | `#F1F6F4` |
+
+### Typography
+
+* **JetBrains Mono** — Headings & technical content
+* **Inter** — Body text & UI elements
+
+---
+
+## 🚀 Getting Started
 
 ```bash
+git clone <repository-url>
+
+cd nebula
+
+npm install
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📂 Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+components/
+├── Hero
+├── Features
+├── Pricing
+├── Testimonials
+├── Navbar
+└── Footer
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+hooks/
+utils/
+data/
+styles/
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🏆 About
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Nebula was developed as a submission for **FrontEnd Battle 3.0**, organized by the Web & Design Society, IIT Bhubaneswar.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The project focuses on combining:
+
+* Premium user experience
+* Frontend engineering excellence
+* Modern interaction design
+* Performance optimization
+* Responsive web development
+
+---
+
+## 👩‍💻 Developer
+
+Developed by **Aditi Garg**
+
+Frontend Developer | AI Enthusiast | Competitive Builder
+
+---
+
+## 📜 License
+
+This project was created for educational and competition purposes.
